@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Main */
+main {
+    margin: 10px;
+    padding: 10px;
+}
+
+/* Lapisan gambar */
+.lapisan {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 300px;
+    height: 300px;
+
+    object-fit: cover;
+
+    opacity: 0.2;
+
+    z-index: -1;
+}
+
+/* Navbar */
+nav {
+    background: rgba(17, 17, 17, 0.9);
+
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    color: #ff9800;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: white;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    margin-left: 25px;
+}
+
+/* Link menu */
+.menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+    padding: 8px 12px;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+/* Hover */
+.menu li a:hover {
+    background: #ff9800;
+    color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        margin-top: 15px;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu li {
+        margin: 10px 0;
+    }
+
+    .lapisan {
+        width: 200px;
+        height: 200px;
+    }
+}
